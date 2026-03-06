@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Juan Carlos Medina | Portafolio PWA</title>
+  <meta name="description" content="Landing Page (base PWA) con experiencia, estudios, habilidades, multimedia y contacto." />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="image2/32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="image2/16.png">
+
+  <meta name="theme-color" content="#007807">
+  <meta name="MobileOptimized" content="width">
+  <meta name="HandheldFriendly" content="true">
+
+  <!-- iOS -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+  <link rel="apple-touch-icon" sizes="192x192" href="image2/192.png">
+
+  <link rel="manifest" href="manifest.json">
+  <script defer src="main.js"></script>
+</head>
+
+<body>
+  <header class="topbar" id="inicio">
+    <div class="container topbar__inner">
+      <div class="logo">
+        <span class="logo__mark">JC</span>
+        <div class="logo__text">
+          <strong>Juan Carlos Medina</strong>
+          <span>Ing. Desarrollo de Software • Soporte TI</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Navegación">
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#estudios">Estudios</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#multimedia">Multimedia</a>
+        <a class="btn btn--small" href="#contacto">Contacto</a>
+      </nav>
+
+      <button class="navBtn" aria-label="Abrir menú" aria-expanded="false">Menú</button>
+    </div>
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__left">
+        <p class="badge">Disponible para prácticas y proyectos</p>
+        <h1>Soporte TI + Desarrollo Web</h1>
+
+        <p class="type" aria-label="Texto animado">
+          <span class="type__static">Yo me enfoco en:</span>
+          <span class="type__dynamic" id="typeText">resolver incidencias</span>
+        </p>
+
+        <p class="hero__text">
+          Estudiante de Ingeniería en Desarrollo de Software con experiencia en soporte técnico,
+          administración de Microsoft 365, Active Directory y desarrollo con React/Node.js.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn" href="#contacto">Enviar mensaje</a>
+          <a class="btn btn--ghost" href="#multimedia">Ver multimedia</a>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi">
+            <div class="kpi__num" data-count="2">0</div>
+            <div class="kpi__label">Prácticas TI</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi__num" data-count="3">0</div>
+            <div class="kpi__label">Bases de datos</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi__num" data-count="6">0</div>
+            <div class="kpi__label">Herramientas clave</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__right">
+        <div class="profileCard reveal">
+          <div class="profileCard__top">
+            <!-- FOTO DE PERFIL (pon tu imagen en img/mi-foto.jpg) -->
+            <div class="avatarPic">
+              <img src="img/image2.jpg" alt="Foto de Juan Carlos"
+                onerror="this.style.display='none'; this.parentElement.classList.add('noPhoto');" />
+              <div class="avatarFallback">
+                <span>JC</span>
+              </div>
+            </div>
+
+            <div>
+              <h2>Juan Carlos Medina</h2>
+              <p>Chihuahua, México</p>
+            </div>
+          </div>
+
+          <div class="profileCard__grid">
+            <div class="mini">
+              <span>📧</span>
+              <a href="mailto:juamedca81@gmail.com">juamedca81@gmail.com</a>
+            </div>
+            <div class="mini">
+              <span>📱</span>
+              <a href="tel:+526142022081">614-202-2081</a>
+            </div>
+            <div class="mini">
+              <span>🧩</span>
+              <span>Active Directory</span>
+            </div>
+            <div class="mini">
+              <span>☁️</span>
+              <span>Microsoft 365</span>
+            </div>
+            <div class="mini">
+              <span>⚙️</span>
+              <span>Proxmox / VirtualBox</span>
+            </div>
+            <div class="mini">
+              <span>🧠</span>
+              <span>React / Node.js</span>
+            </div>
+          </div>
+
+          <div class="profileCard__cta">
+            <a class="btn btn--small" href="#experiencia">Ver histórico</a>
+            <a class="btn btn--small btn--ghost" href="#habilidades">Ver skills</a>
+          </div>
+        </div>
+
+       
+      </aside>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Sobre mí</h2>
+        <p>
+          Soy proactivo, con gusto por aprender y por resolver problemas. Combino soporte TI
+          (incidencias, redes, cuentas) con desarrollo web para crear soluciones funcionales.
+        </p>
+      </div>
+
+      <div class="twoCol">
+        <article class="panel reveal">
+          <h3>Fortalezas</h3>
+          <ul class="cleanList">
+            <li>✔ Resolución de incidencias y soporte a usuarios</li>
+            <li>✔ Administración básica (Microsoft 365 / Active Directory)</li>
+            <li>✔ Trabajo en equipo, servicio al cliente y puntualidad</li>
+            <li>✔ Desarrollo web (React / Node / HTML / CSS / JS)</li>
+          </ul>
+        </article>
+
+        <article class="panel reveal">
+          <h3>Objetivo</h3>
+          <p>
+            Crecer en desarrollo de software y sistemas, aportando soluciones eficientes y mejorando
+            procesos con tecnología.
+          </p>
+          <div class="note">
+            <span>🌍 Idiomas:</span> Español (Nativo) • Inglés (A1)
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section class="section section--tint" id="experiencia">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Histórico de empleos</h2>
+      </div>
+
+      <div class="cards">
+        <article class="jobCard reveal">
+          <header>
+            <h3>CROCSA — Practicante Soporte Técnico TI</h3>
+            <span class="date">09/2024 – 02/2025</span>
+          </header>
+          <ul class="bullets">
+            <li>Soporte a equipos, mantenimiento hardware/software</li>
+            <li>Administración de usuarios, grupos y permisos (AD)</li>
+            <li>Microsoft 365: licencias, Exchange, Teams, OneDrive, SharePoint</li>
+            <li>Redes, impresoras y dispositivos de comunicación</li>
+          </ul>
+        </article>
+
+        <article class="jobCard reveal">
+          <header>
+            <h3>Escuela Primaria — Responsable de TI y Docente</h3>
+            <span class="date">03/2025 – 05/2025</span>
+          </header>
+          <ul class="bullets">
+            <li>Encargado del área de TI, soporte a personal</li>
+            <li>Configuración y administración de redes</li>
+            <li>Apoyo académico a alumnos de 6.º año</li>
+          </ul>
+        </article>
+
+        <article class="jobCard reveal">
+          <header>
+            <h3>CROCSA — Practicante Soporte Técnico TI</h3>
+            <span class="date">06/2025 – 10/2025</span>
+          </header>
+          <ul class="bullets">
+            <li>Atención de incidencias y solución de problemas técnicos</li>
+            <li>Administración de Microsoft 365 y Active Directory</li>
+            <li>Capacitación a empleados en herramientas digitales</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="wideCTA reveal">
+        <div>
+          <h3>¿Qué puedo aportar?</h3>
+          <p>Soporte TI + administración + desarrollo web para automatizar y mejorar procesos.</p>
+        </div>
+        <a class="btn" href="#contacto">Hablemos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTUDIOS -->
+  <section class="section" id="estudios">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Estudios</h2>
+        <p>Formación técnica y universitaria en software y soporte.</p>
+      </div>
+
+      <div class="studyGrid">
+        <article class="studyCard reveal">
+          <h3>Ingeniería en Desarrollo de Software</h3>
+          <p class="muted">Universidad Tecnológica de Chihuahua</p>
+          <p class="muted">01/2025 – Actual (9.º cuatrimestre de 11)</p>
+        </article>
+
+        <article class="studyCard reveal">
+          <h3>TSU en Desarrollo de Software</h3>
+          <p class="muted">Universidad Tecnológica de Chihuahua</p>
+          <p class="muted">01/2023 – 12/2024 • Titulado (Enero 2025)</p>
+        </article>
+
+        <article class="studyCard reveal">
+          <h3>Técnico en Soporte y Mantenimiento</h3>
+          <p class="muted">CBTis 158</p>
+          <p class="muted">06/2019 – 06/2021</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="habilidades">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Habilidades técnicas</h2>
+        <p>Stack y herramientas clave.</p>
+      </div>
+
+      <div class="skillLayout">
+        <article class="panel reveal">
+          <h3>Administración</h3>
+          <div class="meter">
+            <div class="meter__row">
+              <span>Active Directory / GPO</span>
+              <div class="meter__bar"><i style="--w:88%"></i></div>
+            </div>
+            <div class="meter__row">
+              <span>Microsoft 365</span>
+              <div class="meter__bar"><i style="--w:84%"></i></div>
+            </div>
+            <div class="meter__row">
+              <span>Virtualización</span>
+              <div class="meter__bar"><i style="--w:72%"></i></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel reveal">
+          <h3>Desarrollo</h3>
+          <div class="pillGrid">
+            <span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">JavaScript</span>
+            <span class="pill">React</span><span class="pill">Node.js</span><span class="pill">Bootstrap</span>
+            <span class="pill">Git/GitHub</span><span class="pill">VS Code</span>
+          </div>
+        </article>
+
+        <article class="panel reveal">
+          <h3>Bases de datos</h3>
+          <div class="pillGrid">
+            <span class="pill">MongoDB</span><span class="pill">SQL Server</span><span class="pill">MySQL</span>
+          </div>
+          <p class="muted">Consultas y manejo básico para proyectos académicos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MULTIMEDIA -->
+  <section class="section" id="multimedia">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Multimedia</h2>
+      </div>
+
+      <div class="mediaGrid">
+        <div class="photoWall">
+          <figure class="photo reveal">
+            <img src="img/Lenguaje.jpg" alt="Captura 1" onerror="this.style.display='none'; this.parentElement.classList.add('phFallback');">
+            <figcaption>Proyecto Web</figcaption>
+          </figure>
+          <figure class="photo reveal">
+            <img src="img/soporte.jpg" alt="Captura 2" onerror="this.style.display='none'; this.parentElement.classList.add('phFallback');">
+            <figcaption>Soporte TI</figcaption>
+          </figure>
+          <figure class="photo reveal">
+            <img src="img/DB.jpg" alt="Captura 3" onerror="this.style.display='none'; this.parentElement.classList.add('phFallback');">
+            <figcaption>Base de Datos</figcaption>
+          </figure>
+          <figure class="photo reveal">
+            <img src="img/virtualizacion.jpg" alt="Captura 4" onerror="this.style.display='none'; this.parentElement.classList.add('phFallback');">
+            <figcaption>Virtualización</figcaption>
+          </figure>
+        </div>
+
+        <div class="videoBox reveal">
+          <h3>Video / Demo</h3>
+          <div class="videoFrame">
+            <iframe
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="Video Demo"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section section--tint" id="contacto">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Contacto</h2>
+        <p>Formulario que abre tu correo con el mensaje listo.</p>
+      </div>
+
+      <div class="contactWrap">
+        <form class="panel form reveal" id="contactForm">
+          <label>Nombre
+            <input id="nombre" type="text" placeholder="Tu nombre" required />
+          </label>
+          <label>Correo
+            <input id="correo" type="email" placeholder="tucorreo@gmail.com" required />
+          </label>
+          <label>Asunto
+            <input id="asunto" type="text" placeholder="Ej. Proyecto / Prácticas / Duda" required />
+          </label>
+          <label>Mensaje
+            <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+          </label>
+
+          <button class="btn" type="submit">Enviar por correo</button>
+        </form>
+
+        <aside class="panel reveal">
+          <h3>Datos rápidos</h3>
+          <ul class="cleanList">
+            <li>📧 juamedca81@gmail.com</li>
+            <li>📱 614-202-2081</li>
+            <li>📍 Chihuahua, Chihuahua</li>
+            <li>🧾 Licencia: A</li>
+          </ul>
+
+          <div class="divider"></div>
+
+          <h3>Llamada a la acción</h3>
+          <p class="muted">Si necesitas apoyo en TI o un proyecto web, mándame un mensaje.</p>
+          <a class="btn btn--small" href="#inicio">Volver arriba</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Juan Carlos Medina • Landing Page para PWA</p>
+      <a class="up" href="#inicio" aria-label="Subir">↑</a>
+    </div>
+  </footer>
+
+  <script>
+    // Menú móvil
+    const navBtn = document.querySelector(".navBtn");
+    const nav = document.querySelector(".nav");
+    navBtn.addEventListener("click", () => {
+      const open = nav.classList.toggle("nav--open");
+      navBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+
+    // Reveal on scroll
+    const els = document.querySelectorAll(".reveal");
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("show"); });
+    }, { threshold: 0.12 });
+    els.forEach(el => io.observe(el));
+
+    // Contadores
+    const kpis = document.querySelectorAll("[data-count]");
+    let counted = false;
+    const kpiIO = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting && !counted) {
+          counted = true;
+          kpis.forEach(c => {
+            const target = Number(c.dataset.count);
+            let cur = 0;
+            const step = Math.max(1, Math.floor(target / 25));
+            const t = setInterval(() => {
+              cur += step;
+              if (cur >= target) { cur = target; clearInterval(t); }
+              c.textContent = cur;
+            }, 20);
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    kpiIO.observe(document.querySelector(".hero"));
+
+    // Typing rotativo
+    const words = ["resolver incidencias", "administrar Microsoft 365", "configurar redes", "desarrollar en React/Node", "mejorar procesos"];
+    const el = document.getElementById("typeText");
+    let i = 0;
+    setInterval(() => {
+      i = (i + 1) % words.length;
+      el.classList.remove("pop");
+      void el.offsetWidth;
+      el.textContent = words[i];
+      el.classList.add("pop");
+    }, 1900);
+
+    // Formulario mailto
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value.trim();
+      const correo = document.getElementById("correo").value.trim();
+      const asunto = document.getElementById("asunto").value.trim();
+      const mensaje = document.getElementById("mensaje").value.trim();
+
+      const to = "juamedca81@gmail.com";
+      const subject = encodeURIComponent(asunto);
+      const body = encodeURIComponent(
+        `Hola Juan Carlos,\n\n${mensaje}\n\n---\nNombre: ${nombre}\nCorreo: ${correo}\n`
+      );
+      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
